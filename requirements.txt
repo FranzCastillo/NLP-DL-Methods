@@ -1,0 +1,23 @@
+# Manejo de datasets y preprocesamiento
+datasets>=2.21.0
+tqdm>=4.66.0
+pysbd>=0.3.4
+spacy>=3.7.2
+fasttext-wheel>=0.9.2
+regex>=2024.5.15
+nltk
+# Modelado y deep learning
+torch>=2.3.0
+torchvision>=0.18.0
+transformers>=4.44.0
+tokenizers>=0.19.1
+sentencepiece>=0.2.0
+
+# Utilidades
+numpy>=1.26.0
+pandas>=2.2.0
+
+# (opcional) para notebooks interactivos
+jupyter>=1.0.0
+tensorflow
+matplotlib
